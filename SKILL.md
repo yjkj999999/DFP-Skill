@@ -1,3 +1,10 @@
+---
+name: dfp-skill
+description: SAP Enterprise Ultra-Wide Presentation Generator with AI-Empowered methodology. Generate professional presentations for enterprise summits, financial digitalization, and valuation reports. Features 51年SAP技术演进, Joule生成式AI助手, RPA案例(93.75%效率提升), ESG碳资产管理, 数智财务四大能力穿透分析.
+version: 6.0.0
+tools: [Bash, Read, Write, RunCommand]
+---
+
 # DFP-Skill (Digital Finance Presentation Skill)
 
 > **SAP Enterprise Ultra-Wide Presentation Generator | Cross-Platform PPTX + macOS Keynote MCP**
